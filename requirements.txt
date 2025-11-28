@@ -1,0 +1,4 @@
+dnspython==2.8.0
+pymongo==4.15.4
+python-dotenv==1.2.1
+setuptools==80.9.0
