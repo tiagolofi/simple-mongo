@@ -10,7 +10,7 @@ setup(
     packages=find_packages(),
     python_requires=">=3.9",
     install_requires=[
-        "pymongo", "pyhton-dotenv"
+        "pymongo", "python-dotenv"
     ],
     extras_require={
     },
